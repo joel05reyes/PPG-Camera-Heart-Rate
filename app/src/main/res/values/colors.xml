@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="background_dark">#0F0F14</color>
+    <color name="surface_dark">#1A1A24</color>
+    <color name="surface_card">#22222E</color>
+    <color name="accent_red">#E53935</color>
+    <color name="accent_red_light">#FF6B6B</color>
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#9E9EAA</color>
+    <color name="color_r">#EF5350</color>
+    <color name="color_g">#66BB6A</color>
+    <color name="color_b">#42A5F5</color>
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+</resources>

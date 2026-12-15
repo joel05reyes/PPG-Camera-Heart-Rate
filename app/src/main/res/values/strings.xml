@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PPG Heart Rate</string>
+    <string name="subtitle">Medición de pulso cardíaco por fotopletismografía</string>
+
+    <string name="instructions_title">📋 Instrucciones</string>
+    <string name="instructions_body">1. Coloca la yema de tu dedo índice cubriendo suavemente el lente de la cámara frontal.\n2. Asegúrate de que la vista previa se vea roja y uniforme.\n3. Presiona el botón de captura y mantén el dedo firme.\n4. La grabación durará 7 segundos.</string>
+
+    <string name="btn_capture">Capturar señal PPG</string>
+    <string name="btn_back">Medir nuevamente</string>
+    <string name="recording">Grabando…</string>
+    <string name="status_ready">Listo para medir</string>
+    <string name="status_recording">Grabando video PPG…</string>
+    <string name="status_processing">Procesando señal…</string>
+
+    <string name="result_title">Ritmo Cardíaco Estimado</string>
+    <string name="bpm_unit">lpm</string>
+    <string name="chart_raw_title">Señales RGB — Crudas</string>
+    <string name="chart_filtered_title">Señales RGB — Filtradas (0.4 – 4 Hz)</string>
+    <string name="chart_r_title">Canal R filtrado — Detección de picos</string>
+    <string name="stat_peaks">Picos R detectados</string>
+    <string name="stat_duration">Duración</string>
+
+    <!-- Error dialogs -->
+    <string name="dialog_retry_title">Señal insuficiente</string>
+    <string name="dialog_retry_msg">No se detectó una señal PPG válida. Asegúrate de cubrir completamente el lente con la yema del dedo y de mantenerlo quieto.</string>
+    <string name="dialog_retry_btn">Volver a intentar</string>
+    <string name="dialog_permission_title">Permiso de cámara requerido</string>
+    <string name="dialog_permission_msg">Esta aplicación requiere acceso a la cámara para medir el pulso cardíaco.</string>
+    <string name="dialog_ok">Aceptar</string>
+</resources>

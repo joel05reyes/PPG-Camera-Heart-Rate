@@ -1,0 +1,20 @@
+# Gradle y compilación
+.gradle/
+build/
+*.apk
+*.aab
+
+# Configuración local
+local.properties
+.idea/
+*.iml
+.artifacts/
+.kotlin/
+.vscode/
+
+# Firma
+*.jks
+*.keystore
+
+# Videos de prueba (pueden contener datos de personas)
+*.mp4

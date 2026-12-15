@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Si usas este trabajo, por favor cítalo y menciona a sus autores."
+title: "PPG Camera Heart Rate: ritmo cardíaco con la cámara del celular"
+type: software
+authors:
+  - family-names: Reyes Barrios
+    given-names: Joel Eduardo
+  - family-names: Nieto Cruz
+    given-names: Hosman Javier
+  - family-names: Polo Molano
+    given-names: Estefanía
+repository-code: "https://github.com/joel05reyes/PPG-Camera-Heart-Rate"
+license: MIT
