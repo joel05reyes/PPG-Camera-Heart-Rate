@@ -69,7 +69,7 @@ app/src/main/java/com/ppg/heartrate/
 
 ## Autores
 
-Joel Eduardo Reyes Barrios · Hosman Javier Nieto Cruz · Estefanía Polo Molano. Universidad Distrital Francisco José de Caldas, Bogotá.
+[Joel Eduardo Reyes Barrios](https://github.com/joel05reyes) · [Hosman Javier Nieto Cruz](https://github.com/oHs-coder) · [Estefanía Polo Molano](https://github.com/Esteffannia). Universidad Distrital Francisco José de Caldas, Bogotá.
 
 ## Licencia y atribución
 
